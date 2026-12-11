@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lil Saco's Caregiving Chatroom</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #34445a;
+  background: #fff8fc;
+  line-height: 1.6;
+}
+header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(120deg, #f8dce9, #dceeff);
+}
+header .birds { font-size: 65px; }
+header h1 {
+  color: #435d83;
+  font-size: 34px;
+  margin: 8px 0;
+}
+header p { font-size: 18px; }
+nav {
+  background: #7899c5;
+  padding: 14px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 13px;
+  font-weight: bold;
+}
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 25px 18px;
+}
+section {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 22px 0;
+  box-shadow: 0 3px 12px #dce2ed;
+}
+h2 { color: #6488b6; }
+.butterflies {
+  text-align: center;
+  font-size: 27px;
+  letter-spacing: 15px;
+  padding: 10px;
+}
+.button {
+  display: inline-block;
+  background: #7899c5;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #dceeff;
+  color: #435d83;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="birds">🕊️ 🕊️</div>
+  <h1>Lil Saco's Caregiving Chatroom</h1>
+  <p>A place where caregivers find friendship, understanding and support.</p>
+  <div class="butterflies">🦋 🦋 🦋</div>
+</header>
+
+<nav>
+  <a href="#about">About Us</a>
+  <a href="#support">Support</a>
+  <a href="#resources">Resources</a>
+  <a href="#chatroom">Chatroom</a>
+</nav>
+
+<main>
+  <section id="about">
+    <h2>Welcome, Caregivers!</h2>
+    <p>
+      Welcome to Lil Saco's Caregiving Chatroom.
+      This is a place created for family caregivers
+      who give their time, love and care to others.
+    </p>
+    <p>
+      You are not alone. Here, we believe caregivers
+      deserve encouragement, understanding and a place
+      where their voices can be heard.
+    </p>
+  </section>
+
+  <section id="support">
+    <h2>Caregiver Support</h2>
+    <p>
+      Caring for someone can be rewarding, but it can
+      also be challenging. Let's encourage one another,
+      share experiences and remind each other to take
+      care of ourselves, too.
+    </p>
+  </section>
+
+  <section id="resources">
+    <h2>Caregiver Resources</h2>
+    <ul>
+      <li>Caregiving tips and information</li>
+      <li>Medicaid and caregiver assistance information</li>
+      <li>Self-care and wellness</li>
+      <li>Helpful community resources</li>
+    </ul>
+  </section>
+
+  <section id="chatroom">
+    <h2>Our Caregiving Chatroom</h2>
+    <p>
+      Our private member chatroom is coming soon.
+      We are working toward creating a welcoming
+      space for caregivers to connect and support
+      one another.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <p>Lil Saco's Caregiving Chatroom</p>
+  <p>Sharing care, strength and encouragement.</p>
+</footer>
+
+</body>
+</html>
